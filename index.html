@@ -9,20 +9,54 @@
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <!-- Nav injected by nav.js -->
 
+  <!-- Hero -->
   <section class="hero">
     <div class="container hero-content">
       <h1>Where Little Ones <span>Shine</span></h1>
-      <p class="hero-subtitle">A safe, nurturing, and fun environment where your child grows through play, creativity, and discovery.</p>
-      <a href="contact.html" class="btn btn-primary">Enroll Now</a>
+      <p class="hero-subtitle">A warm, nurturing home-away-from-home where your child discovers the joy of learning through play, creativity, and friendship.</p>
+      <div class="hero-buttons">
+        <a href="#about" class="btn btn-primary">Discover Our World</a>
+        <a href="contact.html" class="btn btn-outline">Schedule a Tour</a>
+      </div>
     </div>
     <div class="hero-wave">
       <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path fill="var(--color-bg)" d="M0,64 C360,120 1080,0 1440,64 L1440,120 L0,120 Z"></path></svg>
     </div>
   </section>
 
-  <section class="section features">
+  <!-- Our Story -->
+  <section class="section about-section decor-flowers" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80" alt="Bright, colorful daycare classroom with learning stations">
+        </div>
+        <div class="about-text">
+          <h2>Our <span>Story</span></h2>
+          <p>Sunshine Daycare was founded with a simple belief: every child deserves a place where they feel safe, loved, and inspired. For over 15 years, we've been that place for hundreds of families in Springfield.</p>
+          <p>Our experienced team of early childhood educators creates a warm, stimulating environment where children learn through play. From messy art projects to outdoor adventures, every day at Sunshine is filled with wonder and discovery.</p>
+          <div class="about-stats">
+            <div class="about-stat">
+              <div class="stat-number">15+</div>
+              <div class="stat-label">Years of Care</div>
+            </div>
+            <div class="about-stat">
+              <div class="stat-number">200+</div>
+              <div class="stat-label">Happy Families</div>
+            </div>
+            <div class="about-stat">
+              <div class="stat-number">6</div>
+              <div class="stat-label">Expert Teachers</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Parents Love Us -->
+  <section class="section features decor-flowers">
     <div class="container">
       <h2 class="section-title">Why Parents <span>Love</span> Us</h2>
       <div class="features-grid">
@@ -34,7 +68,7 @@
         <div class="feature-card">
           <div class="feature-icon">🛡️</div>
           <h3>Safe & Secure</h3>
-          <p>Licensed facility with background-checked staff, secure entry, and live parent updates.</p>
+          <p>Licensed facility with background-checked staff, secure entry, and live parent updates throughout the day.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">🌱</div>
@@ -45,15 +79,107 @@
     </div>
   </section>
 
-  <section class="section cta-section">
-    <div class="container" style="text-align:center;">
-      <h2>Ready to Give Your Child the <span>Best Start</span>?</h2>
-      <p style="margin: 1rem 0 2rem; font-size: 1.1rem; opacity: 0.8;">Schedule a tour or start the enrollment process today.</p>
-      <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+  <!-- A Day at Sunshine -->
+  <section class="section day-preview">
+    <div class="container">
+      <h2 class="section-title">A Day at <span>Sunshine</span></h2>
+      <div class="day-preview-grid">
+        <div class="day-card">
+          <div class="day-card-icon">🌅</div>
+          <h4>Morning Welcome</h4>
+          <p>7:00 – 9:00 AM</p>
+        </div>
+        <div class="day-card">
+          <div class="day-card-icon">📚</div>
+          <h4>Circle & Learning</h4>
+          <p>9:00 – 10:30 AM</p>
+        </div>
+        <div class="day-card">
+          <div class="day-card-icon">🌳</div>
+          <h4>Outdoor Play</h4>
+          <p>10:30 – 11:30 AM</p>
+        </div>
+        <div class="day-card">
+          <div class="day-card-icon">🍎</div>
+          <h4>Lunch & Rest</h4>
+          <p>11:30 AM – 2:00 PM</p>
+        </div>
+        <div class="day-card">
+          <div class="day-card-icon">🎭</div>
+          <h4>Enrichment</h4>
+          <p>2:00 – 4:30 PM</p>
+        </div>
+        <div class="day-card">
+          <div class="day-card-icon">👋</div>
+          <h4>Pickup</h4>
+          <p>4:30 – 6:00 PM</p>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:2rem;">
+        <a href="schedule.html" class="btn btn-accent">See Full Schedule</a>
+      </div>
     </div>
   </section>
 
-  <!-- Footer injected by nav.js -->
+  <!-- Programs Preview -->
+  <section class="section decor-flowers">
+    <div class="container">
+      <h2 class="section-title">Our <span>Programs</span></h2>
+      <div class="programs-preview">
+        <div class="program-preview-card">
+          <div class="program-preview-img" style="background-image: url('https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=600&q=80');"></div>
+          <h3>Infants</h3>
+          <div class="program-preview-body">
+            <p>Gentle, nurturing care for babies 6 weeks to 12 months with a 1:3 caregiver ratio.</p>
+            <a href="programs.html" class="btn btn-secondary">Learn More</a>
+          </div>
+        </div>
+        <div class="program-preview-card">
+          <div class="program-preview-img" style="background-image: url('https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=600&q=80');"></div>
+          <h3>Toddlers</h3>
+          <div class="program-preview-body">
+            <p>Exploration and independence for ages 1–3, with play-based learning and 1:4 ratios.</p>
+            <a href="programs.html" class="btn btn-secondary">Learn More</a>
+          </div>
+        </div>
+        <div class="program-preview-card">
+          <div class="program-preview-img" style="background-image: url('https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80');"></div>
+          <h3>Pre-K</h3>
+          <div class="program-preview-body">
+            <p>Kindergarten-ready curriculum for ages 3–5, blending academics with creative play.</p>
+            <a href="programs.html" class="btn btn-secondary">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Testimonial -->
+  <section class="section featured-testimonial">
+    <div class="container">
+      <div class="featured-testimonial-content">
+        <div class="testimonial-stars">★ ★ ★ ★ ★</div>
+        <blockquote>"Sunshine Daycare has been an absolute blessing for our family. My daughter has flourished here — she's more confident, creative, and loves going to 'school' every morning!"</blockquote>
+        <cite>
+          Sarah Johnson
+          <span>Parent of Emma, age 4</span>
+        </cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gentle CTA -->
+  <section class="section cta-section">
+    <div class="container" style="text-align:center;">
+      <h2>Ready to See What Makes Us <span>Special</span>?</h2>
+      <p style="margin: 1rem 0 2rem; font-size: 1.1rem;">Come visit us and see why families love Sunshine Daycare.</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary">Schedule a Tour</a>
+        <a href="faq.html" class="btn btn-outline">Read Our FAQ</a>
+      </div>
+    </div>
+  </section>
+
   <script src="js/nav.js"></script>
   <script src="js/main.js"></script>
 </body>
