@@ -317,3 +317,37 @@ img { max-width: 100%; display: block; }
   .program-content { grid-template-columns: 1fr; }
   .program-image { height: 200px; }
 }
+
+/* ── Timeline ── */
+.timeline { position: relative; max-width: 700px; margin: 0 auto; }
+.timeline::before {
+  content: ''; position: absolute; left: 110px; top: 0; bottom: 0;
+  width: 3px; background: var(--color-light-gray);
+}
+.timeline-item {
+  display: flex; gap: 1.5rem; margin-bottom: 1.5rem; position: relative;
+}
+.timeline-time {
+  flex: 0 0 100px; text-align: right; padding-top: 1rem;
+  font-family: var(--font-heading); font-weight: 700; font-size: 0.85rem;
+  color: var(--accent, var(--color-primary));
+}
+.timeline-card {
+  flex: 1; background: var(--color-white); border-radius: var(--radius);
+  padding: 1.25rem 1.5rem; box-shadow: var(--shadow);
+  border-left: 4px solid var(--accent, var(--color-primary));
+  position: relative;
+}
+.timeline-card::before {
+  content: ''; position: absolute; left: -1.75rem; top: 1.15rem;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--accent, var(--color-primary)); border: 3px solid var(--color-bg);
+}
+.timeline-card h3 { font-size: 1.05rem; margin-bottom: 0.35rem; }
+.timeline-card p { font-size: 0.9rem; opacity: 0.75; }
+@media (max-width: 600px) {
+  .timeline::before { left: 16px; }
+  .timeline-item { flex-direction: column; gap: 0; padding-left: 2.5rem; }
+  .timeline-time { text-align: left; padding-top: 0; margin-bottom: 0.25rem; flex: none; }
+  .timeline-card::before { left: -2.2rem; }
+}
