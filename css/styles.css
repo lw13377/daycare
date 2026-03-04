@@ -375,3 +375,25 @@ img { max-width: 100%; display: block; }
 }
 .testimonial-author strong { font-family: var(--font-heading); }
 .testimonial-author p { font-size: 0.8rem; opacity: 0.6; margin-top: 0.15rem; }
+
+/* ── Contact ── */
+.contact-layout {
+  display: grid; grid-template-columns: 1fr 1.2fr; gap: 3rem;
+  align-items: start;
+}
+.contact-info-item { margin-bottom: 1.5rem; }
+.contact-info-item h3 { font-size: 1rem; color: var(--color-secondary); margin-bottom: 0.3rem; }
+.contact-info-item p { opacity: 0.8; }
+.contact-map {
+  border-radius: var(--radius); height: 200px;
+  display: flex; align-items: center; justify-content: center;
+  margin-top: 1rem;
+}
+.contact-form-wrapper {
+  background: var(--color-white); border-radius: var(--radius);
+  padding: 2.5rem; box-shadow: var(--shadow);
+}
+.contact-form-wrapper h3 { margin-bottom: 1.5rem; }
+@media (max-width: 768px) {
+  .contact-layout { grid-template-columns: 1fr; }
+}
