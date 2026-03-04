@@ -265,3 +265,30 @@ img { max-width: 100%; display: block; }
 @media (max-width: 600px) {
   .gallery-wide { grid-column: span 1; }
 }
+
+/* ── Teachers ── */
+.teachers-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+.teacher-card {
+  background: var(--color-white); border-radius: var(--radius);
+  padding: 2rem; text-align: center; box-shadow: var(--shadow);
+  transition: transform 0.2s;
+}
+.teacher-card:hover { transform: translateY(-4px); }
+.teacher-photo {
+  width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 1.25rem;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-heading); font-weight: 800; font-size: 1.5rem;
+  color: rgba(0,0,0,0.3);
+}
+.teacher-role {
+  color: var(--color-secondary); font-weight: 600;
+  font-size: 0.9rem; margin-bottom: 0.75rem;
+}
+.teacher-bio { font-size: 0.92rem; opacity: 0.8; margin-bottom: 0.75rem; }
+.teacher-fun {
+  font-size: 0.85rem; font-style: italic; color: var(--color-accent);
+  padding-top: 0.75rem; border-top: 1px solid var(--color-light-gray);
+}
