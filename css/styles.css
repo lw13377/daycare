@@ -397,3 +397,6 @@ img { max-width: 100%; display: block; }
 @media (max-width: 768px) {
   .contact-layout { grid-template-columns: 1fr; }
 }
+
+/* ── FAQ List ── */
+.faq-list { max-width: 750px; margin: 0 auto; }
